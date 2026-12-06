@@ -1,0 +1,38 @@
+{
+    "people": [
+        {
+            "person": "Jonathan Attias",
+            "books": [
+                {
+                    "title": "La désobéissance fertile",
+                    "author": "Jonathan Attias",
+                    "link_amazon_book": "https://link.amazon/B0jkGR14R",
+                    "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61XOFQxQFIL._SY522_.jpg"
+                },
+                {
+                    "title": "Le prophète",
+                    "author": "Khalil Gibran",
+                    "link_amazon_book": "https://link.amazon/B0dEmKMev",
+                    "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91vFKHyTa5L._SY522_.jpg"
+                }
+            ]
+        },
+        {
+            "person": "Caroline Perez",
+            "books": [
+                {
+                    "title": "Les Quatre Accords toltèques",
+                    "author": "Don Miguel Ruiz",
+                    "link_amazon_book": "https://link.amazon/B0gOgsAyQ",
+                    "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61VftQMhYdL._SY522_.jpg"
+                },
+                {
+                    "title": "Mener le bon combat",
+                    "author": "Céline Guillaume",
+                    "link_amazon_book": "https://link.amazon/B0eY2X3DT",
+                    "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71NgxiQbg7L._SY522_.jpg"
+                }
+            ]
+        }
+    ]
+}

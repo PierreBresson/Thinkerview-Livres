@@ -6,6 +6,27 @@
 
 Liste des recommandations lecture/films des invités de ThinkerView (3 livres pour la communauté) avec titre de l'oeuvre et auteur.
 
+Peut-on arrêter la fin du monde ? Gary Stevenson
+> 20 Novembre 2026
+> [youtube](https://www.youtube.com/watch?v=mXFx10RFOjk)
+
+Gary Stevenson
+- La peste - Albert Camus
+- Candide - Voltaire
+- Les Milliardaires ne paient pas d’impôt sur le revenu et nous allons y mettre fin - Gabriel Zucman 
+
+Hacker l'habitat, sortir du crédit ? Jonathan Attias et Caroline Perez
+> 20 Novembre 2026
+> [youtube](https://www.youtube.com/watch?v=wjdrsXb8CdM)
+
+Jonathan Attias
+- La désobéissance fertile - Jonathan Attias
+- Le prophète - Khalil Gibran
+
+Caroline Perez
+- Les Quatre Accords toltèques - Don Miguel Ruiz
+- Mener le bon combat - Céline Guillaume
+
 Black Bloc contre BlackRock, qui gagne ? David Baverez
 > 22 Octobre 2026
 > [youtube](https://www.youtube.com/watch?v=mfxK8OWRgL0)
