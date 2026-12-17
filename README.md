@@ -6,6 +6,29 @@
 
 Liste des recommandations lecture/films des invités de ThinkerView (3 livres pour la communauté) avec titre de l'oeuvre et auteur.
 
+Sortie de l'Union Européenne ou la mort ? François Asselineau
+> 30 Novembre 2026
+> [youtube](https://www.youtube.com/watch?v=dePAn-neqbw)
+
+François Asselineau
+- La Bhagavad-Gita
+- Le Coran
+- La Bible
+
+France: La décision la plus importante de son histoire? Camille Adam et Olivier Berruyer
+> 27 Novembre 2026
+> [youtube](https://www.youtube.com/watch?v=phNlZ5oNOiY)
+
+Camille Adam
+- EuroTragedy - Ashoka Mody
+- Deux heures de lucidité - Noam Chomsky
+
+Olivier Berruyer
+- Deux heures de lucidité - Noam Chomsky
+- L'Oeuvre d'Hannah Arendt
+- La bombe - Howard Zinn
+- 1984 - George Orwell
+
 Peut-on arrêter la fin du monde ? Gary Stevenson
 > 20 Novembre 2026
 > [youtube](https://www.youtube.com/watch?v=mXFx10RFOjk)

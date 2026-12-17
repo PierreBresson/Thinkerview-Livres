@@ -1,0 +1,44 @@
+{
+    "people": [
+        {
+            "person": "Camille Adam",
+            "books": [
+                {
+                    "title": "EuroTragedy",
+                    "author": "Ashoka Mody",
+                    "link_amazon_book": "https://link.amazon/B0bItik8J",
+                    "image": "https://m.media-amazon.com/images/I/61KPV+J7i8L._AC_AIweblab1392912,T4_SF658,1044_PQ60_.jpg"
+                },
+                {
+                    "title": "L'invention de l'Europe",
+                    "author": "Emmanuel Todd",
+                    "link_amazon_book": "https://link.amazon/B02jsAoVX",
+                    "image": "https://m.media-amazon.com/images/I/71r-RJhJ2SL._AC_AIweblab1392912,T4_SF634,1044_PQ60_.jpg"
+                }
+            ]
+        },
+        {
+            "person": "Olivier Berruyer",
+            "books": [
+                {
+                    "title": "Deux heures de lucidité",
+                    "author": "Noam Chomsky",
+                    "link_amazon_book": "https://link.amazon/B0dYpclGu",
+                    "image": "https://m.media-amazon.com/images/I/61yUQwnlkbL._AC_AIweblab1392912,T4_SF714,1044_PQ60_.jpg"
+                },
+                {
+                    "title": "La bombe",
+                    "author": "Howard Zinn",
+                    "link_amazon_book": "https://link.amazon/B09LVng12",
+                    "image": "https://m.media-amazon.com/images/I/71w1da5hoHL._AC_AIweblab1392912,T4_SF606,1044_PQ60_.jpg"
+                },
+                {
+                    "title": "1984",
+                    "author": "George Orwell",
+                    "link_amazon_book": "https://amzn.to/3HeBWV7",
+                    "image": "https://m.media-amazon.com/images/I/71Y9X7FYkcL._SY522_.jpg"
+                }
+            ]
+        }
+    ]
+}

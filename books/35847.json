@@ -1,0 +1,27 @@
+{
+    "people": [
+        {
+            "person": "François Asselineau",
+            "books": [
+                {
+                    "title": "Le Nouveau Testament",
+                    "author": "La Bible",
+                    "link_amazon_book": "https://link.amazon/B0dyzdoKB",
+                    "image": "https://m.media-amazon.com/images/I/91ckZWdmCPL._AC_AIweblab1392912,T4_SF684,1044_PQ60_.jpg"
+                },
+                {
+                    "title": "La Bhagavad-Gita",
+                    "author": "Inconnu",
+                    "link_amazon_book": "https://link.amazon/B0h3BSIRq",
+                    "image": "https://m.media-amazon.com/images/I/51fTSRbONyL._AC_AIweblab1392912,T4_SF608,1044_PQ60_.jpg"
+                },
+                {
+                    "title": "Le Coran",
+                    "author": "Inconnu",
+                    "link_amazon_book": "https://link.amazon/B0gThWksi",
+                    "image": "https://m.media-amazon.com/images/I/61zVfcyYO2L._AC_AIweblab1392912,T4_SF752,1044_PQ60_.jpg"
+                }
+            ]
+        }
+    ]
+}
